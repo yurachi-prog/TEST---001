@@ -1,0 +1,16 @@
+[
+    {
+        "id": "31d76b9f39d8df1f",
+        "name": "trisha",
+        "email": "trishachangi65@gmail.com",
+        "password": "$2y$10$MVr4b/HKRUQGT/RbL3Y/JuHN4Tfmpf/AvDo1bI0WHR5/Q3BF9HHte",
+        "created_at": "2026-12-08T10:20:42+01:00"
+    },
+    {
+        "id": "5fa3b4c857b645cc",
+        "name": "Eunice",
+        "email": "trishaeunice123@gmail.com",
+        "password": "$2y$10$P3/GsNyMtufgth3GoknxieqomrwbWMJiuWxriYHDi1jeTgG1cqBVW",
+        "created_at": "2026-12-08T11:34:55+01:00"
+    }
+]
